@@ -19,7 +19,7 @@ A cable can be easily made, using a typical charging cable with a microUSB conne
 - Using Rasperry Pi:
 &NewLine;  
 &NewLine;  
-![image](https://github.com/user-attachments/assets/bd0b6a0b-0c03-4127-ac66-68c21b4347e0)
+![image](https://github.com/user-attachments/assets/bd0b6a0b-0c03-4127-ac66-68c21b4347e0)  
 &NewLine;  
 &NewLine;  
 To open the session from the Rpi, previously with raspi-config it should look like this:

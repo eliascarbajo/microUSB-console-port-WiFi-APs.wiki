@@ -8,13 +8,15 @@ These APs have a UART chip using 3.3 volt levels, just like a Raspberry Pi or a 
 &NewLine;  
 &NewLine;  
 A cable can be easily made, using a typical charging cable with a microUSB connector, we cut the connector at the other end, to connect it as follows:
-Using Flipper Zero:
+&NewLine;  
+&NewLine;  
+- Using Flipper Zero:
 &NewLine;  
 &NewLine;  
 ![image](https://github.com/user-attachments/assets/9087ffc4-89f1-4e50-8b0c-b0bace571cb3)
 &NewLine;  
 &NewLine;  
-Using Rasperry Pi:
+- Using Rasperry Pi:
 &NewLine;  
 &NewLine;  
 ![image](https://github.com/user-attachments/assets/bd0b6a0b-0c03-4127-ac66-68c21b4347e0)

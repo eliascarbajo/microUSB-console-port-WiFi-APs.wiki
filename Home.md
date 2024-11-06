@@ -27,10 +27,10 @@ To open the session from the Rpi, previously with raspi-config it should look li
 &NewLine;  
 
 
-The serial login shell is disabled 
+The serial login shell is disabled
 &NewLine;  
-&NewLine;  
-The serial interface is enabled 
+
+The serial interface is enabled
 &NewLine;  
 &NewLine;  
 

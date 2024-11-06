@@ -16,7 +16,7 @@ A cable can be easily made, using a typical charging cable with a microUSB conne
 ![image](https://github.com/user-attachments/assets/9087ffc4-89f1-4e50-8b0c-b0bace571cb3)
 &NewLine;  
 &NewLine;  
-- Using Rasperry Pi:
+- Using Rasperry Pi:  
 &NewLine;  
 &NewLine;  
 ![image](https://github.com/user-attachments/assets/bd0b6a0b-0c03-4127-ac66-68c21b4347e0)  
